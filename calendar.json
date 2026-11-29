@@ -1,252 +1,23 @@
 {
- "updated_at": "2026-11-28T23:39:10Z",
- "last_success": "2026-11-28T23:39:10Z",
+ "updated_at": "2026-11-29T07:22:28Z",
+ "last_success": "2026-11-29T07:22:28Z",
  "ok": {
   "feed": true,
   "ff_this": true,
   "ff_next": true
  },
  "errors": {},
- "count": 48,
- "fed_speeches": 3,
- "actuals": 20,
- "next_week_added": 23,
+ "count": 23,
+ "fed_speeches": 1,
+ "actuals": 0,
+ "next_week_added": 0,
  "events": [
-  {
-   "title": "Flash Manufacturing PMI",
-   "date": "2026-11-23T09:45:00-05:00",
-   "impact": "Medium",
-   "forecast": "54.5",
-   "previous": "54.9",
-   "actual": "54.5",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Flash Services PMI",
-   "date": "2026-11-23T09:45:00-05:00",
-   "impact": "Medium",
-   "forecast": "55.6",
-   "previous": "56.1",
-   "actual": "54.7",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "FOMC Member Williams Speaks",
-   "date": "2026-11-23T16:00:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "date": "2026-11-24T08:15:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "23.0K",
-   "actual": "21.0K",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "HPI m/m",
-   "date": "2026-11-24T09:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.2%",
-   "previous": "0.2%",
-   "actual": "0.0%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "S&P/CS Composite-20 HPI y/y",
-   "date": "2026-11-24T09:00:00-05:00",
-   "impact": "Low",
-   "forecast": "2.7%",
-   "previous": "2.6%",
-   "actual": "2.6%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "CB Consumer Confidence",
-   "date": "2026-11-24T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "92.4",
-   "previous": "91.9",
-   "actual": "103.3",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Richmond Manufacturing Index",
-   "date": "2026-11-24T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-2",
-   "previous": "-2",
-   "actual": "3",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "API Weekly Statistical Bulletin",
-   "date": "2026-11-24T16:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "FOMC Member Bowman Speaks",
-   "date": "2026-11-25T07:25:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Core PCE Price Index m/m",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.3%",
-   "previous": "0.3%",
-   "actual": "0.3%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Prelim GDP q/q",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "3.5%",
-   "previous": "3.4%",
-   "actual": "4.3%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Prelim GDP Price Index q/q",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "2.3%",
-   "previous": "2.3%",
-   "actual": "1.9%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Core Durable Goods Orders m/m",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "0.5%",
-   "actual": "0.5%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Durable Goods Orders m/m",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.7%",
-   "previous": "1.9%",
-   "actual": "0.2%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Personal Income m/m",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.3%",
-   "actual": "0.7%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Personal Spending m/m",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.6%",
-   "actual": "0.3%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Unemployment Claims",
-   "date": "2026-11-25T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "201K",
-   "previous": "202K",
-   "actual": "189K",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "New Home Sales",
-   "date": "2026-11-25T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "650K",
-   "previous": "614K",
-   "actual": "701K",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Crude Oil Inventories",
-   "date": "2026-11-25T10:30:00-05:00",
-   "impact": "Low",
-   "forecast": "2.0M",
-   "previous": "3.4M",
-   "actual": "1.1M",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Natural Gas Storage",
-   "date": "2026-11-25T12:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-19B",
-   "previous": "20B",
-   "actual": "-24B",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Beige Book",
-   "date": "2026-11-25T14:00:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Bank Holiday",
-   "date": "2026-11-26T08:00:00-05:00",
-   "impact": "Holiday",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Goods Trade Balance",
-   "date": "2026-11-27T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "-135.9B",
-   "previous": "-135.1B",
-   "actual": "-149.5B",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Prelim Wholesale Inventories m/m",
-   "date": "2026-11-27T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "0.7%",
-   "actual": "0.9%",
-   "actual_source": "ForexFactory"
-  },
   {
    "title": "Chicago PMI",
    "date": "2026-11-30T09:45:00-05:00",
    "impact": "Low",
    "forecast": "54.2",
    "previous": "55.3"
-  },
-  {
-   "title": "RCM/TIPP Economic Optimism",
-   "date": "2026-12-01T00:00:00-05:00",
-   "impact": "Low",
-   "forecast": "49.3",
-   "previous": "48.5"
-  },
-  {
-   "title": "Omdia Total Vehicle Sales",
-   "date": "2026-12-01T00:00:00-05:00",
-   "impact": "Low",
-   "forecast": "15.7M",
-   "previous": "15.5M"
   },
   {
    "title": "Final Manufacturing PMI",
@@ -289,6 +60,20 @@
    "impact": "Low",
    "forecast": "71.1",
    "previous": "75.2"
+  },
+  {
+   "title": "RCM/TIPP Economic Optimism",
+   "date": "2026-12-01T10:10:00-05:00",
+   "impact": "Low",
+   "forecast": "49.3",
+   "previous": "48.5"
+  },
+  {
+   "title": "Omdia Total Vehicle Sales",
+   "date": "2026-12-01T10:15:00-05:00",
+   "impact": "Low",
+   "forecast": "15.7M",
+   "previous": "15.5M"
   },
   {
    "title": "API Weekly Statistical Bulletin",
@@ -379,14 +164,14 @@
    "date": "2026-12-04T10:00:00-05:00",
    "impact": "Medium",
    "forecast": "53.1",
-   "previous": "51.5"
+   "previous": "51.0"
   },
   {
    "title": "Prelim UoM Inflation Expectations",
    "date": "2026-12-04T10:00:00-05:00",
    "impact": "Medium",
    "forecast": "",
-   "previous": "3.7%"
+   "previous": "4.3%"
   }
  ]
 }
