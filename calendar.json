@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T15:05:42Z",
- "last_success": "2026-12-02T15:05:42Z",
+ "updated_at": "2026-12-03T14:15:13Z",
+ "last_success": "2026-12-03T14:15:13Z",
  "ok": {
   "feed": true,
   "ff_this": false,
@@ -155,7 +155,7 @@
    "title": "Natural Gas Storage",
    "date": "2026-12-03T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B"
   },
   {
