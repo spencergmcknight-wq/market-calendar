@@ -1,197 +1,215 @@
 {
- "updated_at": "2026-12-06T02:19:00Z",
- "last_success": "2026-12-06T02:19:00Z",
+ "updated_at": "2026-12-06T11:50:30Z",
+ "last_success": "2026-12-06T11:50:30Z",
  "ok": {
   "feed": true,
   "ff_this": false,
-  "ff_next": false,
-  "te": true
+  "ff_next": false
  },
  "errors": {
   "ff_this": "HTTP 403",
   "ff_next": "HTTP 403"
  },
- "count": 23,
- "fed_speeches": 1,
- "actuals": 8,
+ "count": 28,
+ "fed_speeches": 4,
+ "actuals": 0,
  "next_week_added": 0,
  "events": [
   {
-   "title": "Chicago PMI",
-   "date": "2026-11-30T09:45:00-05:00",
+   "title": "Consumer Credit m/m",
+   "date": "2026-12-07T15:00:00-05:00",
    "impact": "Low",
-   "forecast": "54.2",
-   "previous": "55.3",
-   "actual": "57.4",
-   "actual_source": "ForexFactory"
+   "forecast": "14.2B",
+   "previous": "27.8B"
   },
   {
-   "title": "Final Manufacturing PMI",
-   "date": "2026-12-01T09:45:00-05:00",
+   "title": "NFIB Small Business Index",
+   "date": "2026-12-08T06:00:00-05:00",
    "impact": "Low",
-   "forecast": "54.5",
-   "previous": "54.5",
-   "actual": "53.8",
-   "actual_source": "ForexFactory"
+   "forecast": "98.3",
+   "previous": "97.8"
   },
   {
-   "title": "ISM Manufacturing PMI",
-   "date": "2026-12-01T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "55.0",
-   "previous": "55.5",
-   "actual": "55.4",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "JOLTS Job Openings",
-   "date": "2026-12-01T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "7.44M",
-   "previous": "7.52M",
-   "actual": "7.74M",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "Construction Spending m/m",
-   "date": "2026-12-01T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.7%",
-   "previous": "-1.9%",
-   "actual": "1.7%",
-   "actual_source": "ForexFactory"
-  },
-  {
-   "title": "FOMC Member Bowman Speaks",
-   "date": "2026-12-01T10:00:00-05:00",
+   "title": "ADP Weekly Employment Change",
+   "date": "2026-12-08T08:15:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "ISM Manufacturing Prices",
-   "date": "2026-12-01T10:00:00-05:00",
+   "title": "ADP Weekly Employment Change",
+   "date": "2026-12-08T08:16:00-05:00",
    "impact": "Low",
-   "forecast": "71.4",
-   "previous": "75.2",
-   "actual": "70.2",
-   "actual_source": "ForexFactory"
+   "forecast": "",
+   "previous": "21.0K"
   },
   {
-   "title": "RCM/TIPP Economic Optimism",
-   "date": "2026-12-01T10:02:00-05:00",
+   "title": "Revised Nonfarm Productivity q/q",
+   "date": "2026-12-08T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "49.3",
-   "previous": "48.5",
-   "actual": "45.4",
-   "actual_source": "ForexFactory"
+   "forecast": "4.3%",
+   "previous": "3.6%"
   },
   {
-   "title": "Omdia Total Vehicle Sales",
-   "date": "2026-12-01T10:15:00-05:00",
+   "title": "Revised Unit Labor Costs q/q",
+   "date": "2026-12-08T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "15.8M",
-   "previous": "15.5M",
-   "actual": "15.7M",
-   "actual_source": "ForexFactory"
+   "forecast": "-1.4%",
+   "previous": "-0.7%"
+  },
+  {
+   "title": "Trade Balance",
+   "date": "2026-12-08T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "-119.4B",
+   "previous": "-105.0B"
+  },
+  {
+   "title": "10-y Bond Auction",
+   "date": "2026-12-08T13:01:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "5.02|2.5"
   },
   {
    "title": "API Weekly Statistical Bulletin",
-   "date": "2026-12-01T16:30:00-05:00",
+   "date": "2026-12-08T16:30:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "ADP Non-Farm Employment Change",
-   "date": "2026-12-02T08:15:00-05:00",
+   "title": "Existing Home Sales",
+   "date": "2026-12-09T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "80K",
-   "previous": "86K"
+   "forecast": "3.67B",
+   "previous": "3.75M"
+  },
+  {
+   "title": "Final Wholesale Inventories m/m",
+   "date": "2026-12-09T10:00:00-05:00",
+   "impact": "Low",
+   "forecast": "0.9%",
+   "previous": "0.9%"
   },
   {
    "title": "Crude Oil Inventories",
-   "date": "2026-12-02T10:30:00-05:00",
-   "impact": "Low",
-   "forecast": "1.0M",
-   "previous": "1.1M"
-  },
-  {
-   "title": "Challenger Job Cuts y/y",
-   "date": "2026-12-03T05:30:00-05:00",
+   "date": "2026-12-09T10:30:00-05:00",
    "impact": "Low",
    "forecast": "",
-   "previous": "-71.3%"
+   "previous": "3.3M"
   },
   {
-   "title": "Unemployment Claims",
-   "date": "2026-12-03T08:30:00-05:00",
-   "impact": "Low",
-   "forecast": "192K",
-   "previous": "189K"
-  },
-  {
-   "title": "Final Services PMI",
-   "date": "2026-12-03T09:45:00-05:00",
-   "impact": "Low",
-   "forecast": "54.7",
-   "previous": "54.7"
-  },
-  {
-   "title": "ISM Services PMI",
-   "date": "2026-12-03T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "54.6",
-   "previous": "54.5"
-  },
-  {
-   "title": "Factory Orders m/m",
-   "date": "2026-12-03T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "1.8%"
-  },
-  {
-   "title": "Natural Gas Storage",
-   "date": "2026-12-03T10:30:00-05:00",
-   "impact": "Low",
-   "forecast": "-22B",
-   "previous": "-24B"
-  },
-  {
-   "title": "Average Hourly Earnings m/m",
-   "date": "2026-12-04T08:30:00-05:00",
+   "title": "Federal Funds Rate",
+   "date": "2026-12-09T14:00:00-05:00",
    "impact": "High",
-   "forecast": "0.3%",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "date": "2026-12-09T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Statement",
+   "date": "2026-12-09T14:00:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Press Conference",
+   "date": "2026-12-09T14:30:00-05:00",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Core CPI m/m",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "Core CPI y/y",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "title": "CPI m/m",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "title": "Non-Farm Employment Change",
-   "date": "2026-12-04T08:30:00-05:00",
+   "title": "CPI y/y",
+   "date": "2026-12-10T08:30:00-05:00",
    "impact": "High",
-   "forecast": "92K",
-   "previous": "165K"
+   "forecast": "3.7%",
+   "previous": "3.7%"
   },
   {
-   "title": "Unemployment Rate",
-   "date": "2026-12-04T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "4.1%",
-   "previous": "4.1%"
+   "title": "Unemployment Claims",
+   "date": "2026-12-10T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "193K",
+   "previous": "181K"
   },
   {
-   "title": "Prelim UoM Consumer Sentiment",
-   "date": "2026-12-04T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "53.4",
-   "previous": "51.0"
+   "title": "Natural Gas Storage",
+   "date": "2026-12-10T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-24B"
   },
   {
-   "title": "Prelim UoM Inflation Expectations",
-   "date": "2026-12-04T10:00:00-05:00",
+   "title": "30-y Bond Auction",
+   "date": "2026-12-10T13:01:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "5.44|2.4"
+  },
+  {
+   "title": "Federal Budget Balance",
+   "date": "2026-12-10T14:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-404.1B"
+  },
+  {
+   "title": "FOMC Member Barkin Speaks",
+   "date": "2026-12-11T09:40:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Member Goolsbee Speaks",
+   "date": "2026-12-11T09:40:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Member Waller Speaks",
+   "date": "2026-12-11T14:00:00-05:00",
    "impact": "Medium",
    "forecast": "",
-   "previous": "4.3%"
+   "previous": ""
+  },
+  {
+   "title": "FOMC Member Cook Speaks",
+   "date": "2026-12-11T14:15:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
   }
  ]
 }
