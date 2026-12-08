@@ -1,17 +1,18 @@
 {
- "updated_at": "2026-12-08T04:21:48Z",
- "last_success": "2026-12-08T04:21:48Z",
+ "updated_at": "2026-12-08T18:18:57Z",
+ "last_success": "2026-12-08T18:18:57Z",
  "ok": {
   "feed": true,
   "ff_this": false,
-  "ff_next": false
+  "ff_next": false,
+  "te": true
  },
  "errors": {
   "ff_this": "HTTP 403",
   "ff_next": "HTTP 403"
  },
- "count": 28,
- "fed_speeches": 4,
+ "count": 29,
+ "fed_speeches": 5,
  "actuals": 0,
  "next_week_added": 0,
  "events": [
@@ -31,17 +32,17 @@
   },
   {
    "title": "ADP Weekly Employment Change",
-   "date": "2026-12-08T08:15:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "date": "2026-12-08T08:16:00-05:00",
+   "date": "2026-12-08T08:14:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "21.0K"
+  },
+  {
+   "title": "ADP Weekly Employment Change",
+   "date": "2026-12-08T08:15:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "16.5K"
   },
   {
    "title": "Revised Nonfarm Productivity q/q",
@@ -63,6 +64,13 @@
    "impact": "Low",
    "forecast": "-119.3B",
    "previous": "-105.0B"
+  },
+  {
+   "title": "Treasury Sec Bessent Speaks",
+   "date": "2026-12-08T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
   },
   {
    "title": "10-y Bond Auction",
