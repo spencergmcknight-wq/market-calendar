@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T05:41:44Z",
- "last_success": "2026-12-09T05:41:44Z",
+ "updated_at": "2026-12-09T20:52:40Z",
+ "last_success": "2026-12-09T20:52:40Z",
  "ok": {
   "feed": true,
   "ff_this": false,
@@ -90,7 +90,7 @@
    "title": "Existing Home Sales",
    "date": "2026-12-09T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "3.65B",
+   "forecast": "3.65M",
    "previous": "3.75M"
   },
   {
