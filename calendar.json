@@ -1,10 +1,11 @@
 {
- "updated_at": "2026-12-15T11:59:26Z",
- "last_success": "2026-12-15T11:59:26Z",
+ "updated_at": "2026-12-16T05:26:41Z",
+ "last_success": "2026-12-16T05:26:41Z",
  "ok": {
   "feed": true,
   "ff_this": false,
-  "ff_next": false
+  "ff_next": false,
+  "te": true
  },
  "errors": {
   "ff_this": "HTTP 403",
@@ -131,7 +132,7 @@
    "title": "Flash Services PMI",
    "date": "2026-12-16T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "54.4",
+   "forecast": "54.5",
    "previous": "54.7"
   },
   {
@@ -145,14 +146,14 @@
    "title": "NAHB Housing Market Index",
    "date": "2026-12-16T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "26",
+   "forecast": "25",
    "previous": "25"
   },
   {
    "title": "Crude Oil Inventories",
    "date": "2026-12-16T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.1M",
    "previous": "2.4M"
   },
   {
@@ -194,21 +195,21 @@
    "title": "Pending Home Sales m/m",
    "date": "2026-12-17T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "-0.1%",
+   "forecast": "0.2%",
    "previous": "-4.7%"
   },
   {
    "title": "Natural Gas Storage",
    "date": "2026-12-17T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-43B",
    "previous": "-23B"
   },
   {
    "title": "Current Account",
    "date": "2026-12-18T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "-327B",
+   "forecast": "-328B",
    "previous": "-246B"
   },
   {
