@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:54:17Z",
+ "updated_at": "2027-01-01T02:04:54Z",
  "ok": {
   "factset": true,
   "spdji": false
@@ -10,7 +10,7 @@
  "factset": {
   "value": 16.9,
   "source": "Earnings Insight 2026-12-18",
-  "as_of": "2026-12-31T01:54:17Z"
+  "as_of": "2027-01-01T02:04:54Z"
  },
  "spdji": {}
 }
