@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T23:34:01Z",
- "last_success": "2027-01-01T23:34:01Z",
+ "updated_at": "2027-01-02T06:05:21Z",
+ "last_success": "2027-01-02T06:05:21Z",
  "ok": {
   "feed": true,
   "ff_this": false,
@@ -11,8 +11,8 @@
   "ff_this": "HTTP 403",
   "ff_next": "HTTP 403"
  },
- "count": 12,
- "fed_speeches": 1,
+ "count": 13,
+ "fed_speeches": 2,
  "actuals": 0,
  "next_week_added": 0,
  "events": [
@@ -97,6 +97,13 @@
    "title": "Bank Holiday",
    "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "President Trump Speaks",
+   "date": "2027-01-02T09:00:00-05:00",
+   "impact": "Medium",
    "forecast": "",
    "previous": ""
   }
